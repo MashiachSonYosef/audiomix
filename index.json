@@ -1,0 +1,224 @@
+{
+ "schema": "AUDIO_INDEX_V1",
+ "language": "Hebrew and English",
+ "turns": "word",
+ "voice": "Kokoro v1.0 (Apache 2.0): am_michael in Hebrew; af_heart and af_bella, 80 to 20, in English",
+ "words": "STEP Bible's transliteration and its English, as the page prints them at rest (CC BY 4.0)",
+ "fingerprints": "sha256: a whole book's one sound file; reads_sha256: a line a verse read, its reference, a blank and its words",
+ "books": [
+  {
+   "id": "leviticus",
+   "title": "Leviticus",
+   "of": 27,
+   "chapters": [
+    {
+     "n": 1,
+     "seconds": 630.37,
+     "reads_sha256": "aee15d01048ebf75df5a8ba5bd6ec28304ae9288538e0dff2253d56e343836ea"
+    },
+    {
+     "n": 2,
+     "seconds": 530.12,
+     "reads_sha256": "27b13148068715f7bd5330b094d532024421e59bfee20511cb74442bc3183c43"
+    },
+    {
+     "n": 3,
+     "seconds": 622.83,
+     "reads_sha256": "ab747e0f2bbd0e5c9ac9d769a5cd771a6d38b03b24b4b2265ef33dd31c2f0222"
+    },
+    {
+     "n": 4,
+     "seconds": 1371.01,
+     "reads_sha256": "d9a828c789b9fe32cec6672552fa3ec281d98cd0d51bf757959fe0326703916a"
+    },
+    {
+     "n": 5,
+     "seconds": 1086.85,
+     "reads_sha256": "63775cb99f0617b3479651e4f20b760ecf3e3e063de00d4e28ac360e26eb8225"
+    },
+    {
+     "n": 6,
+     "seconds": 786.85,
+     "reads_sha256": "b5cb17f164da3882eabc8c7a76e839cd2a16b4893578cae1d3600e36021e4161"
+    },
+    {
+     "n": 7,
+     "seconds": 1237.1,
+     "reads_sha256": "75de8d291aa01606caa2552aff2f1dc2249a3156aaefda6528c89334e8294e9b"
+    },
+    {
+     "n": 8,
+     "seconds": 1379.68,
+     "reads_sha256": "881093a76ef7090917fcc7b8b0db1a6f48dae899016edab62ca035787f993030"
+    },
+    {
+     "n": 9,
+     "seconds": 798.55,
+     "reads_sha256": "bb09dd6eb45c17eb21a660700bd24a490dedee8beb4cae76af6df3562f45ab76"
+    },
+    {
+     "n": 10,
+     "seconds": 829.92,
+     "reads_sha256": "ea3d4ca89e9f8627428b0698efdf9dd499e10130c6141e67aa6910b0572a47f9"
+    },
+    {
+     "n": 11,
+     "seconds": 1507.34,
+     "reads_sha256": "48b50d51255d08a95bcc75469b1deea0555f821171881e40deb502af39ff1fea"
+    },
+    {
+     "n": 12,
+     "seconds": 308.42,
+     "reads_sha256": "5ce071e83d1377a73a614f2265ebe77dda6d1821a60ebec1e30e6caf1a60e320"
+    },
+    {
+     "n": 13,
+     "seconds": 2229.19,
+     "reads_sha256": "d8d1c883adb247a2371d4422349f28a97fcc6ea8c9ef64f6814da1e18871776c"
+    },
+    {
+     "n": 14,
+     "seconds": 2051.95,
+     "reads_sha256": "8583eb5bc5570532e5aa4a3d921b600bfe3e70cd3cc5a06e5f2fed04938def9e"
+    },
+    {
+     "n": 15,
+     "seconds": 1182.23,
+     "reads_sha256": "7112502af385237bf18b4610bb0daab72bf4a70e7df94ce194632f39e27c3d3d"
+    },
+    {
+     "n": 16,
+     "seconds": 1387.13,
+     "reads_sha256": "ba42a3ccc133c6a886e1768fe1b300b1ce4c48d4d45546897ea4d6712079cfbf"
+    },
+    {
+     "n": 17,
+     "seconds": 692.11,
+     "reads_sha256": "54dc47379bdc38cd4afce6c7df96529e57af1b8e92252d9534bfa5a0b339554a"
+    },
+    {
+     "n": 18,
+     "seconds": 877.51,
+     "reads_sha256": "b3e68c090eaea447a4812bc0a2929bf46b2e847f1f76b9b029caa7f3e2a1888b"
+    },
+    {
+     "n": 19,
+     "seconds": 1115.25,
+     "reads_sha256": "f81969c0b39001928978001e47acaaa8f118c9d9c3b197acdc6dab23d2ce2694"
+    },
+    {
+     "n": 20,
+     "seconds": 1046.94,
+     "reads_sha256": "434a7f60f4657b3336bcf2296ece59d1c3dde946c66b5a8a524f9b6fd61cec91"
+    },
+    {
+     "n": 21,
+     "seconds": 761.52,
+     "reads_sha256": "cf8651911d0347e429e56e7cfc9cbe2db20f4cd1438a725968bb1b5a1f3639c4"
+    },
+    {
+     "n": 22,
+     "seconds": 1114.17,
+     "reads_sha256": "b310669c0f5e894815ab246b47b30d7dc3595e81795d088698ad167fe8fc698c"
+    },
+    {
+     "n": 23,
+     "seconds": 1529.74,
+     "reads_sha256": "0d3f2c92fc5a12deb81927d5a5cd904c7e1674f934a7395ccb4cca8d15d8d7b9"
+    },
+    {
+     "n": 24,
+     "seconds": 708.84,
+     "reads_sha256": "80868397a1cb446b20febe237d878e7211c366fe6f4dabe93ac300b88cd53b0e"
+    },
+    {
+     "n": 25,
+     "seconds": 1834.57,
+     "reads_sha256": "56dc40008673fb45a5dfa58d0b7ddb6bc8457922ea599f579caacdb4a9b3674c"
+    },
+    {
+     "n": 26,
+     "seconds": 1491.36,
+     "reads_sha256": "aea66fbc63a16ec7cf0194bdd94de597b9c43ea2a41e88a46b9444d4c73c63c6"
+    },
+    {
+     "n": 27,
+     "seconds": 1172.19,
+     "reads_sha256": "44b3624ce915fb5a1deb3ce11c83a2e47a27b9ac1157eb51799c7f0674457527"
+    }
+   ],
+   "whole": {
+    "seconds": 30283.748,
+    "bytes": 53437225,
+    "sha256": "bf2140fb627c21199e84b59474dc75015c8caca65544d13d11672fda10832f70",
+    "from": [
+     0.0,
+     630.375,
+     1160.495,
+     1783.323,
+     3154.329,
+     4241.177,
+     5028.029,
+     6265.133,
+     7644.816,
+     8443.363,
+     9273.285,
+     10780.623,
+     11089.047,
+     13318.235,
+     15370.188,
+     16552.419,
+     17939.549,
+     18631.664,
+     19509.179,
+     20624.428,
+     21671.365,
+     22432.883,
+     23547.055,
+     25076.796,
+     25785.632,
+     27620.201,
+     29111.561
+    ]
+   }
+  },
+  {
+   "id": "ruth",
+   "title": "Ruth",
+   "of": 4,
+   "chapters": [
+    {
+     "n": 1,
+     "seconds": 835.39,
+     "reads_sha256": "80a2fd7599caa03715c28fa409015e9bd4466e76ed7bd43e17fac4127ee172d5"
+    },
+    {
+     "n": 2,
+     "seconds": 972.62,
+     "reads_sha256": "a6bf91a629118e115740286d08c31d5d09f1157c7ed3cc1161df37aace00fde9"
+    },
+    {
+     "n": 3,
+     "seconds": 648.04,
+     "reads_sha256": "cdddc4c41183314e089c0006318cd3f17dc339c0e617363ba72389e9020c1fb4"
+    },
+    {
+     "n": 4,
+     "seconds": 828.09,
+     "reads_sha256": "6b76e243b77051a11c5bb3f8db1eb39ead22393a6871d3e02c1c3a86a6eee3cb"
+    }
+   ],
+   "whole": {
+    "seconds": 3284.137,
+    "bytes": 5794218,
+    "sha256": "92fe3a3314220b2d7ab6b34c482bbf15c56fa0910bb9927e5bff6644c38fba98",
+    "from": [
+     0.0,
+     835.387,
+     1808.009,
+     2456.052
+    ]
+   }
+  }
+ ]
+}
