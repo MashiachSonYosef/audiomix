@@ -219,6 +219,50 @@
      2456.052
     ]
    }
+  },
+  {
+   "id": "lamentations",
+   "title": "Lamentations",
+   "of": 5,
+   "chapters": [
+    {
+     "n": 1,
+     "seconds": 973.35,
+     "reads_sha256": "c70ae0cb90cb202d5829df45dcb7ad1d231b24d83e3eea6e23c706ff304f9175"
+    },
+    {
+     "n": 2,
+     "seconds": 1003.91,
+     "reads_sha256": "cc7ebb12dd870dea866a3294865837168e278a1c555b30d9ffdf7bf97fa338f6"
+    },
+    {
+     "n": 3,
+     "seconds": 1025.34,
+     "reads_sha256": "ee8ac11926e47bd15e27bc7c61d763872decddbbd2b81c39bd6b6da85bfeaefe"
+    },
+    {
+     "n": 4,
+     "seconds": 681.79,
+     "reads_sha256": "9e46f3ee1f1f2b89f7a5919b7af2ac2ddb464c86361c3362e3a995d9c96c9428"
+    },
+    {
+     "n": 5,
+     "seconds": 393.06,
+     "reads_sha256": "2862ca02164dc65ca24c1a8e72fcbfd885a268e2a752de8f1a8e839f95ac0a44"
+    }
+   ],
+   "whole": {
+    "seconds": 4077.445,
+    "bytes": 7190963,
+    "sha256": "df51bdfa035d0b6b620745e448e729f5c1af1722a36febcd587aa5967569a5b9",
+    "from": [
+     0.0,
+     973.349,
+     1977.259,
+     3002.597,
+     3684.384
+    ]
+   }
   }
  ]
 }
