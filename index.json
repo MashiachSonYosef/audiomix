@@ -1737,6 +1737,165 @@
    }
   },
   {
+   "id": "ii-samuel",
+   "title": "II Samuel",
+   "at": "/audiohebrew/word/",
+   "of": 24,
+   "chapters": [
+    {
+     "n": 1,
+     "seconds": 936.64,
+     "reads_sha256": "e279364ab72145b5ac91b82aced24531205ce8987d9dbd08c752eaad75b891cc"
+    },
+    {
+     "n": 2,
+     "seconds": 1314.31,
+     "reads_sha256": "0f123cbcbec051e612581a374f1398470fc8a16a3e788c2f8646062ce330a239"
+    },
+    {
+     "n": 3,
+     "seconds": 1621.16,
+     "reads_sha256": "ceb80fab58f0c7da0d43b39f5a877380b4b4fb4000d57900244cc024f8d471f6"
+    },
+    {
+     "n": 4,
+     "seconds": 585.0,
+     "reads_sha256": "f23d58aef2fb6d8ce70ec74e61e0443e62c8cf6e57814e3f3460b1fcae3598df"
+    },
+    {
+     "n": 5,
+     "seconds": 883.07,
+     "reads_sha256": "99496947eaafd972b5af29ea61048c4581c46a4bca35d8c672e812fed0b417e4"
+    },
+    {
+     "n": 6,
+     "seconds": 939.06,
+     "reads_sha256": "90f7b8f72a29ba74a250571a2a54589368135af212a252cad4958f2f0c86db81"
+    },
+    {
+     "n": 7,
+     "seconds": 1153.93,
+     "reads_sha256": "d84bf8fd0aad1bd515ace61aa4231b94ba1a60959c5238f90a1b53018d216093"
+    },
+    {
+     "n": 8,
+     "seconds": 657.4,
+     "reads_sha256": "bb3c9327b99eb0849203396b46366b17216e8569fbab5ea0564ffd44943f07f5"
+    },
+    {
+     "n": 9,
+     "seconds": 561.31,
+     "reads_sha256": "3b76ca2bb6393de4d2d4933e3cd6b8b260184aaa927a3125ffabaf732ac6e80f"
+    },
+    {
+     "n": 10,
+     "seconds": 792.89,
+     "reads_sha256": "f1bd8e40827d2a817bf9ae2d72e149e76d30823672cc0a61db15d2b4a3244b7d"
+    },
+    {
+     "n": 11,
+     "seconds": 1104.89,
+     "reads_sha256": "2c1e21c35b4d8e181543f6d91e9e021e812a4d9c67fa73e65290a03bb621cbe0"
+    },
+    {
+     "n": 12,
+     "seconds": 1305.48,
+     "reads_sha256": "125a8972eea15e3286b3cfd9dd23109d19322ec6dea59916f7f04937a2341771"
+    },
+    {
+     "n": 13,
+     "seconds": 1610.84,
+     "reads_sha256": "0d7a18b18a17729d04a0655b13d777df48d686fc4b1b131c5448abd2608248db"
+    },
+    {
+     "n": 14,
+     "seconds": 1477.13,
+     "reads_sha256": "edda30bb3daefadbba39e9370a0b70fab35c80eeb6d8b9d8524321317329072b"
+    },
+    {
+     "n": 15,
+     "seconds": 1512.68,
+     "reads_sha256": "612d655dbbf11195965071665528d6c1e50bba9dea169e44b909726d56e02102"
+    },
+    {
+     "n": 16,
+     "seconds": 976.81,
+     "reads_sha256": "579822b42bc9544987b75e10a6ec2303caf14c2e19326b9da667a56ecb385b2e"
+    },
+    {
+     "n": 17,
+     "seconds": 1315.83,
+     "reads_sha256": "d2275b10b83cecbc4a6772d9609de4ea0124d6ee4bf5a7384e0ee74cd46e5641"
+    },
+    {
+     "n": 18,
+     "seconds": 1469.81,
+     "reads_sha256": "9d68857268c59702a95d8cb0852b765c35800f5cf2903abca77aca00ecaf5a0f"
+    },
+    {
+     "n": 19,
+     "seconds": 2007.39,
+     "reads_sha256": "417ec8d478f38886b7a74a5b0d85e11b5d3abd5909edd2cc9755d8877ab0ccc2"
+    },
+    {
+     "n": 20,
+     "seconds": 1124.83,
+     "reads_sha256": "32b82525cbf38838f5cde7bfdfd0d9fad41586bb7da4e37a7eb1d2fc5e3810a8"
+    },
+    {
+     "n": 21,
+     "seconds": 1035.4,
+     "reads_sha256": "66be09173054ebc3408ec2df5bbe1be15553fb1e372b15e79013f7acbf9f7ef2"
+    },
+    {
+     "n": 22,
+     "seconds": 1036.83,
+     "reads_sha256": "be72f5e0d861d019237bdacdec3fcf97294ab996b9193a2daf8cfcfbe4ab9672"
+    },
+    {
+     "n": 23,
+     "seconds": 1140.63,
+     "reads_sha256": "bc0d6a4a221bbdeb551f54dd9ea46113c3e77cc386120a27b6eb10e875114a9b"
+    },
+    {
+     "n": 24,
+     "seconds": 1135.65,
+     "reads_sha256": "3ea98b18bd33837e815a0e29cadd542be94ed796d144004bcbd2f965699406ba"
+    }
+   ],
+   "whole": {
+    "seconds": 27698.961,
+    "bytes": 48791311,
+    "sha256": "c6a05c91a83cbb36297ad635a1af77d1e640ea04d1b9ea2eb9bbc86fe0076eda",
+    "from": [
+     0.0,
+     936.644,
+     2250.951,
+     3872.107,
+     4457.107,
+     5340.175,
+     6279.235,
+     7433.167,
+     8090.564,
+     8651.872,
+     9444.767,
+     10549.661,
+     11855.143,
+     13465.979,
+     14943.111,
+     16455.795,
+     17432.609,
+     18748.44,
+     20218.245,
+     22225.635,
+     23350.461,
+     24385.859,
+     25422.684,
+     26563.312
+    ]
+   }
+  },
+  {
    "id": "lamentations",
    "title": "Lamentations",
    "of": 5,
