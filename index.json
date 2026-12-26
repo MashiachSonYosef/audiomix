@@ -3793,6 +3793,39 @@
    }
   },
   {
+   "id": "malachi",
+   "title": "Malachi",
+   "at": "/audio/word/",
+   "of": 3,
+   "chapters": [
+    {
+     "n": 1,
+     "seconds": 613.88,
+     "reads_sha256": "22e328e4370afb9da96c4b3dc44a4368ba413c355042af45cbacfcc1fc033726"
+    },
+    {
+     "n": 2,
+     "seconds": 687.76,
+     "reads_sha256": "708d6600f3111cd5a64d53b29f4267a7b930370dd0021ea92b0b09cf66303c13"
+    },
+    {
+     "n": 3,
+     "seconds": 949.94,
+     "reads_sha256": "c58852a123a7dd9b35a01b49fd7f54db3a81aed76286c1f0a7806e4e68b06585"
+    }
+   ],
+   "whole": {
+    "seconds": 2251.577,
+    "bytes": 3972124,
+    "sha256": "02c439f50a642329898b3c1f86e2b2190627aae91301c5ba68fcb67e2bd2b125",
+    "from": [
+     0.0,
+     613.877,
+     1301.639
+    ]
+   }
+  },
+  {
    "id": "lamentations",
    "title": "Lamentations",
    "of": 5,
