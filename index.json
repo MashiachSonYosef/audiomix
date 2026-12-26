@@ -5313,6 +5313,93 @@
      3684.384
     ]
    }
+  },
+  {
+   "id": "ecclesiastes",
+   "title": "Ecclesiastes",
+   "at": "/audio/word/",
+   "of": 12,
+   "chapters": [
+    {
+     "n": 1,
+     "seconds": 550.71,
+     "reads_sha256": "7c593d8bc130513e89158e03dd11fd44c7501b27f1e9832bf2d04129adba6bbb"
+    },
+    {
+     "n": 2,
+     "seconds": 964.17,
+     "reads_sha256": "2d46337355ce0086163138857122bba605e89499242be5e2ada035049ff96f81"
+    },
+    {
+     "n": 3,
+     "seconds": 685.82,
+     "reads_sha256": "cc8f7cf3c187dff829b1a36e875bb61d61fac699fa84cfea0dc646c2ad039ce2"
+    },
+    {
+     "n": 4,
+     "seconds": 586.92,
+     "reads_sha256": "26c74a4f614ce607c5576c3055a7c674b440836cba009be84f754f692f8200ea"
+    },
+    {
+     "n": 5,
+     "seconds": 664.59,
+     "reads_sha256": "7c1ab90201d83c972ed50b29b3addb7e0438a5d315a44fc9a6fea97b864dafce"
+    },
+    {
+     "n": 6,
+     "seconds": 429.91,
+     "reads_sha256": "e65b27391a38e9e1441075b63ceed23871c83936169463349bcb4300f8b893b4"
+    },
+    {
+     "n": 7,
+     "seconds": 823.33,
+     "reads_sha256": "8ef339fec2412a3957ef75b7724c32cb62af6e21116a79f86464f6e44137fc5d"
+    },
+    {
+     "n": 8,
+     "seconds": 696.31,
+     "reads_sha256": "f5148403c44f1c5db9b12de4110c2c6f243b2d38c81d764ff8a3b361a5fbef9b"
+    },
+    {
+     "n": 9,
+     "seconds": 776.48,
+     "reads_sha256": "0b7cf1f755b1f899c596d7bd04419daa93f7357734dc49045041a4b44e34851e"
+    },
+    {
+     "n": 10,
+     "seconds": 514.59,
+     "reads_sha256": "c9493d63578959d9df8bc73906ef0e27df34a81e0bc87c8ab04cadec5eeceb9f"
+    },
+    {
+     "n": 11,
+     "seconds": 356.84,
+     "reads_sha256": "a072d284d987e588e9d8fd6d7de47043131c3cfd60b3d39ecbba225bc199d7a0"
+    },
+    {
+     "n": 12,
+     "seconds": 482.85,
+     "reads_sha256": "6d30f10264f75c409c1aa0b1eae1662a114672c236cd13cbd1156e4db9c98358"
+    }
+   ],
+   "whole": {
+    "seconds": 7532.531,
+    "bytes": 13205087,
+    "sha256": "8f5b539a04502ebd52b8b658aba6757266808e25b5bca7ce2ec2df7112739e43",
+    "from": [
+     0.0,
+     550.715,
+     1514.88,
+     2200.704,
+     2787.623,
+     3452.213,
+     3882.12,
+     4705.455,
+     5401.765,
+     6178.245,
+     6692.835,
+     7049.677
+    ]
+   }
   }
  ]
 }
