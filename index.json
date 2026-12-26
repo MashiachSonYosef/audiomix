@@ -5475,6 +5475,92 @@
      7630.941
     ]
    }
+  },
+  {
+   "id": "daniel",
+   "title": "Daniel",
+   "of": 12,
+   "chapters": [
+    {
+     "n": 1,
+     "seconds": 790.75,
+     "reads_sha256": "933fe0cea1d554c307a382a49aea4465f52dd9b480890cecb7843a73e3f6a60f"
+    },
+    {
+     "n": 2,
+     "seconds": 2159.56,
+     "reads_sha256": "75fd0dfb43e466cc6608fed3aa0863811a4477db5aed0c171e6b623e8de3c863"
+    },
+    {
+     "n": 3,
+     "seconds": 1644.67,
+     "reads_sha256": "6973cb4520b1e0682df8f41e628a9d4353b1f6ea2f4782fd94599339d0fdcb45"
+    },
+    {
+     "n": 4,
+     "seconds": 1573.85,
+     "reads_sha256": "635b3d2943bf156cc3d51d05f2d2e3df7ef05cfa09fe9d8c9266a5f73af03792"
+    },
+    {
+     "n": 5,
+     "seconds": 1377.84,
+     "reads_sha256": "2485645e475b1f6fed60735a262afe8b4be6fa21f4ee43fca532c22cd9693aaa"
+    },
+    {
+     "n": 6,
+     "seconds": 1416.85,
+     "reads_sha256": "eb8d517f78246673611e665e8ce64b9bdd422579c2943c7930cc07172b367ca7"
+    },
+    {
+     "n": 7,
+     "seconds": 1278.37,
+     "reads_sha256": "eff42a33623fd3b5fde009e51f8102f37884bf6faaaa46296ba9645ca96de2b4"
+    },
+    {
+     "n": 8,
+     "seconds": 1007.68,
+     "reads_sha256": "3851ba8f595b84296118768a6f21e6f69027269f0b10ebe3d043863857723615"
+    },
+    {
+     "n": 9,
+     "seconds": 1224.25,
+     "reads_sha256": "fee4c272437189c5073033e788a47cab9f7f42c507bb322b97f79c0963da86ca"
+    },
+    {
+     "n": 10,
+     "seconds": 860.24,
+     "reads_sha256": "b63984a00d3fe119774faca24f31884affe6cff3c52fe471055f5cea1a0a698f"
+    },
+    {
+     "n": 11,
+     "seconds": 1658.61,
+     "reads_sha256": "ddd01155e1010eb042b2a649e7782c30b9ba26e035911e1b1e7fa837795ec85d"
+    },
+    {
+     "n": 12,
+     "seconds": 472.81,
+     "reads_sha256": "ec1b1f2fc6083bc37c3c705fbdb7ce7b7c594497edbb33a0eae6c8dca2856c70"
+    }
+   ],
+   "whole": {
+    "seconds": 15465.481,
+    "bytes": 27320555,
+    "sha256": "99c45421bd3c4d26e34b420068d1ce776ed3a11aaf8de306b98f92a1b60117f3",
+    "from": [
+     0.0,
+     790.753,
+     2950.312,
+     4594.98,
+     6168.831,
+     7546.671,
+     8963.525,
+     10241.891,
+     11249.569,
+     12473.824,
+     13334.065,
+     14992.675
+    ]
+   }
   }
  ]
 }
