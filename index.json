@@ -321,6 +321,260 @@
    }
   },
   {
+   "id": "exodus",
+   "title": "Exodus",
+   "of": 40,
+   "chapters": [
+    {
+     "n": 1,
+     "seconds": 609.97,
+     "reads_sha256": "851d3031eb1e8fca3b37dd4e7c791ffd498c5a4f7c856c32703584e0c408bfe6"
+    },
+    {
+     "n": 2,
+     "seconds": 832.37,
+     "reads_sha256": "ff184ed6e4db1adc73156f01e43d5104606e7da9860d52a6cb96420e7c9c659a"
+    },
+    {
+     "n": 3,
+     "seconds": 988.26,
+     "reads_sha256": "6be8be013f3fc05d223536d20981b0666623ec7a25dca2e75592a1d4983a0f89"
+    },
+    {
+     "n": 4,
+     "seconds": 1127.09,
+     "reads_sha256": "2f52b06aba37db4396b9605f121793e20b2976a90772a09d467f3a52c397a4de"
+    },
+    {
+     "n": 5,
+     "seconds": 807.76,
+     "reads_sha256": "8507247be2c4e3c6b4b6ad3848326742bd82cbc4b3c1cd0276f5039e9fd51af0"
+    },
+    {
+     "n": 6,
+     "seconds": 1013.71,
+     "reads_sha256": "076d9c431281eb0e15ba3654560cfdef8cda82ec81b916db6a81827f740cfbb8"
+    },
+    {
+     "n": 7,
+     "seconds": 1042.15,
+     "reads_sha256": "09dafb3d5995df6dfdcd1a83e3a8e3fbced23849b23c392105ce468aff7fa436"
+    },
+    {
+     "n": 8,
+     "seconds": 1060.5,
+     "reads_sha256": "ed9a4954eb5726c6164cc2d3be3b535a1f4d6d42b5e64f7fe8839048401c5264"
+    },
+    {
+     "n": 9,
+     "seconds": 1302.32,
+     "reads_sha256": "4164dc0d5a215bcb458c28edba0d74ad53822a7152e1b4dff17eeca4f3b58122"
+    },
+    {
+     "n": 10,
+     "seconds": 1202.81,
+     "reads_sha256": "4df116d146d07ddbf431c254306387f787524e1c137e3020dba1626f47716ec7"
+    },
+    {
+     "n": 11,
+     "seconds": 439.3,
+     "reads_sha256": "8c6d548a3bf6248e9ec4cf0de98a985e565140cefb868414f9ed523b42f1a418"
+    },
+    {
+     "n": 12,
+     "seconds": 1902.94,
+     "reads_sha256": "bbcf7a2187e8dc3dfac5851447c7533feeb9eaf7dc1e99ad38bd677e7bacdac5"
+    },
+    {
+     "n": 13,
+     "seconds": 825.36,
+     "reads_sha256": "eb6f502ee045e7148e8bc8953717a07dc9c4ae2ef8f71da9a21239d02739402f"
+    },
+    {
+     "n": 14,
+     "seconds": 1175.42,
+     "reads_sha256": "99fb89a51a0ca8de59db381d0cd79984e95d772a4e1df62d8239706c92499742"
+    },
+    {
+     "n": 15,
+     "seconds": 834.77,
+     "reads_sha256": "c55436697d8bd0d08b398cba506637627c34c31ab297455d94878cc04f45c532"
+    },
+    {
+     "n": 16,
+     "seconds": 1369.11,
+     "reads_sha256": "d1d8206bd3b44ec2cf5e402229f26dd63576dada82cbd616eb4b0bdca191564a"
+    },
+    {
+     "n": 17,
+     "seconds": 621.5,
+     "reads_sha256": "675783f96c0591f9db5a9de331e5002fdbd8c4fdec49561d21a9d91e4c81b6c5"
+    },
+    {
+     "n": 18,
+     "seconds": 1034.81,
+     "reads_sha256": "52d593da1930b336e9cb904b12f4cd8b69e94e340955d9d689d90bf4b1077a46"
+    },
+    {
+     "n": 19,
+     "seconds": 936.8,
+     "reads_sha256": "36ac23ed4eed733a74b1a8c32fa66e82f3953a05e5bc0b1bff447ff9a91886a8"
+    },
+    {
+     "n": 20,
+     "seconds": 780.81,
+     "reads_sha256": "63c490912a555fcdf6ba674e2e91ddf29597d2f1b76c663592ad7588ffb73ba8"
+    },
+    {
+     "n": 21,
+     "seconds": 1132.04,
+     "reads_sha256": "02c6b392079d6e27171e24eb68446e884471141087ab553e73a31df824485fb2"
+    },
+    {
+     "n": 22,
+     "seconds": 914.73,
+     "reads_sha256": "6658978a14bf4cfe07d293bb81a7b05744611244ba026e6ef5bb99a30986c185"
+    },
+    {
+     "n": 23,
+     "seconds": 1014.1,
+     "reads_sha256": "8d368e82010be00fad54e6128fcc447b39a368de825dc18b40dce6ad3fadd339"
+    },
+    {
+     "n": 24,
+     "seconds": 635.91,
+     "reads_sha256": "07e9003ce38c60df14ba482d82d1685a59f70a59914e53300cb4936e6501b25c"
+    },
+    {
+     "n": 25,
+     "seconds": 1137.44,
+     "reads_sha256": "8242698d1eae8c4213607d37c7d8af5382478a6ad93542d07eb04599331c3094"
+    },
+    {
+     "n": 26,
+     "seconds": 1251.85,
+     "reads_sha256": "4688ec6fb87e26405ec99b4e80073667b3f045af276c59c7fb0c1d57a6458ce2"
+    },
+    {
+     "n": 27,
+     "seconds": 691.49,
+     "reads_sha256": "dfdba479103efcfa1cd127a172e87e4a25730a9028306dd8f9dcf600f3eeb517"
+    },
+    {
+     "n": 28,
+     "seconds": 1523.45,
+     "reads_sha256": "088df05a72771bb6fee9b28c12ea4d0bd4a19511e543d9de561b3181a7941435"
+    },
+    {
+     "n": 29,
+     "seconds": 1642.05,
+     "reads_sha256": "92d24dcc1798aa0f2a7e59c5ee1de8c47db5a6d780fe47403fe018cca82141ce"
+    },
+    {
+     "n": 30,
+     "seconds": 1201.26,
+     "reads_sha256": "759f895c284b952d78dc694068d0f58ce1f00d255c51f559a6554b196eb841a1"
+    },
+    {
+     "n": 31,
+     "seconds": 579.94,
+     "reads_sha256": "504389b745d6eaa15e9c64adb57a82728ffe58c82d099175e52178300c161b45"
+    },
+    {
+     "n": 32,
+     "seconds": 1365.28,
+     "reads_sha256": "c30beb7bd7e5bfd1ab479f3b2ae15750a3aa16bfc8df8e2c5fe73cce536b81df"
+    },
+    {
+     "n": 33,
+     "seconds": 878.75,
+     "reads_sha256": "fc340a47617db7530952d602fab3c61d1a38c48f818279559a19ba028f44c8bf"
+    },
+    {
+     "n": 34,
+     "seconds": 1356.7,
+     "reads_sha256": "73bc7ef5532ebd4790ca7b540f8f76434b74198216aed304a5ad6cea3da39261"
+    },
+    {
+     "n": 35,
+     "seconds": 1102.37,
+     "reads_sha256": "8f40043a92879c2803709c337eb7a0fa34f2cc57fbd503afb3836ab4306de90a"
+    },
+    {
+     "n": 36,
+     "seconds": 1319.73,
+     "reads_sha256": "b917f3eb0bf3fa520a374271ba61a5d5d61ce0a4acf60de3969cbab9ca0f02a4"
+    },
+    {
+     "n": 37,
+     "seconds": 922.94,
+     "reads_sha256": "ff8873311048667f0ed3be08ad3dbbbf73bfbf2943509366bf4b4d459d901ace"
+    },
+    {
+     "n": 38,
+     "seconds": 1068.07,
+     "reads_sha256": "d355e3ae00afd6690c0677ece332783d16e5da1c0f62e65b4bb17ace4494aa27"
+    },
+    {
+     "n": 39,
+     "seconds": 1410.42,
+     "reads_sha256": "a445c73c2329e234d046f744ada98d0debfe9cf4f2fd99a36f80d55033702df1"
+    },
+    {
+     "n": 40,
+     "seconds": 1035.38,
+     "reads_sha256": "f2039d4a45f1c4fda1f81fcb89c46f67dd26f1ba8351245cf94eddfb29f63e79"
+    }
+   ],
+   "whole": {
+    "seconds": 42091.688,
+    "bytes": 74174010,
+    "sha256": "be0a227197b6fb6717b73db09f46b03669e92882545ab395649c86e6e8309f49",
+    "from": [
+     0.0,
+     609.968,
+     1442.343,
+     2430.604,
+     3557.696,
+     4365.46,
+     5379.167,
+     6421.317,
+     7481.821,
+     8784.14,
+     9986.952,
+     10426.248,
+     12329.191,
+     13154.551,
+     14329.968,
+     15164.74,
+     16533.852,
+     17155.353,
+     18190.163,
+     19126.964,
+     19907.773,
+     21039.817,
+     21954.543,
+     22968.645,
+     23604.555,
+     24741.997,
+     25993.849,
+     26685.344,
+     28208.799,
+     29850.847,
+     31052.105,
+     31632.047,
+     32997.331,
+     33876.081,
+     35232.779,
+     36335.151,
+     37654.884,
+     38577.824,
+     39645.892,
+     41056.312
+    ]
+   }
+  },
+  {
    "id": "leviticus",
    "title": "Leviticus",
    "of": 27,
