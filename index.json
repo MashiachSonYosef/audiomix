@@ -1199,6 +1199,165 @@
    }
   },
   {
+   "id": "joshua",
+   "title": "Joshua",
+   "at": "/audiohebrew/word/",
+   "of": 24,
+   "chapters": [
+    {
+     "n": 1,
+     "seconds": 793.25,
+     "reads_sha256": "27b75a56229f0d53ce87366f6bd4f6871b6711c13900539010da604d8a77669d"
+    },
+    {
+     "n": 2,
+     "seconds": 1009.17,
+     "reads_sha256": "fb185168f5e37ba782175ae2977034d95c86dda095c3dc0f06ddb42793ec6634"
+    },
+    {
+     "n": 3,
+     "seconds": 744.36,
+     "reads_sha256": "fbbf2b03690d8dfa37e1f7307329d6b4db140c3a1159815dd4a119d1e390b475"
+    },
+    {
+     "n": 4,
+     "seconds": 984.84,
+     "reads_sha256": "9c5e53f806b5b382bb53cfbf84b8d6fd32e39322cd4844bde9e82901675c52c4"
+    },
+    {
+     "n": 5,
+     "seconds": 725.65,
+     "reads_sha256": "c85530fabc31b7e78faee8a1b7157c721ae0e685232a709de34a75208dea0020"
+    },
+    {
+     "n": 6,
+     "seconds": 1177.9,
+     "reads_sha256": "ce97ae2e586ca1cfade41f76b290fc0279e9ee21bf7d38e9f6e54234a6d9c679"
+    },
+    {
+     "n": 7,
+     "seconds": 1243.57,
+     "reads_sha256": "0a5837bb1c572bae4c599e3017d7ff6134b8f625cc86683ff74dd01de29d9143"
+    },
+    {
+     "n": 8,
+     "seconds": 1546.83,
+     "reads_sha256": "776adee80adb1089318845c94c8a7e58222be2832b752b5ff5bc19e0edb2f8d5"
+    },
+    {
+     "n": 9,
+     "seconds": 1070.94,
+     "reads_sha256": "dddea5d6beb3f543da9c7010cb19651b26f5f2595a160709b613c227aa6c7dc8"
+    },
+    {
+     "n": 10,
+     "seconds": 1923.72,
+     "reads_sha256": "eabcd49b76aaa991a9eb3d82799cd1c0141daf9452179ce6384fd21b9ec4f39c"
+    },
+    {
+     "n": 11,
+     "seconds": 1009.64,
+     "reads_sha256": "487566e9be98a748c5076414bcab17a1e3b89b5650ea45b5deaae53b264359a6"
+    },
+    {
+     "n": 12,
+     "seconds": 643.43,
+     "reads_sha256": "d21a3a7140e2fb227820ecbf2e02fc9b9558040eecea81f347af5848e605b528"
+    },
+    {
+     "n": 13,
+     "seconds": 1149.99,
+     "reads_sha256": "cffa3f1d36d6b6458c23f077ebc41fcb43d89576c00e6fa1a0b11e34949d8937"
+    },
+    {
+     "n": 14,
+     "seconds": 695.88,
+     "reads_sha256": "1b61a924ed58c2011554d684ef34c9ed84496acc08150b97c3805e1b010ad99c"
+    },
+    {
+     "n": 15,
+     "seconds": 1441.07,
+     "reads_sha256": "3697f1824d134e37c2cc62b8bc720246b26e474060d49eec109759d8ef7ddf2f"
+    },
+    {
+     "n": 16,
+     "seconds": 332.93,
+     "reads_sha256": "5915ec589bd077c6c91c69c1de62362b5c5082a213b10e72189a94d621e2be5a"
+    },
+    {
+     "n": 17,
+     "seconds": 876.56,
+     "reads_sha256": "eb07f73c4d4850a18de13347170708d9fbc552f453dcfca7bebbb4be01114624"
+    },
+    {
+     "n": 18,
+     "seconds": 1051.69,
+     "reads_sha256": "599a45ac6262a68ac449e272d8ff6d4fba5f0b2e93a0bfb8c9322c74734a0e35"
+    },
+    {
+     "n": 19,
+     "seconds": 1291.88,
+     "reads_sha256": "401b108676e5b3958eb82bc2976170c339e1c0aa914968bbebf6b38b04e433a6"
+    },
+    {
+     "n": 20,
+     "seconds": 431.99,
+     "reads_sha256": "11ab9585e001d8b944bf9f06d899af87e5ecda1b91cae01a74fd8a7068c01512"
+    },
+    {
+     "n": 21,
+     "seconds": 1412.17,
+     "reads_sha256": "d502aa32b4caf02cf5370868d436e6c9be35640da781fc9726b9c1d96b3577e6"
+    },
+    {
+     "n": 22,
+     "seconds": 1747.63,
+     "reads_sha256": "78491efe8be6250b92293a146420294f27d9f9337e37ec5215e9654bcce84506"
+    },
+    {
+     "n": 23,
+     "seconds": 760.03,
+     "reads_sha256": "841f7269ae385f7e3958ebdadff0a34e806fa32b7ad75577a61a3cac9a27efa8"
+    },
+    {
+     "n": 24,
+     "seconds": 1412.03,
+     "reads_sha256": "f51d8ecfae7753ae37c603691ac2db85af743d7133647b7685e24d7081544d00"
+    }
+   ],
+   "whole": {
+    "seconds": 25477.125,
+    "bytes": 44971521,
+    "sha256": "c57d6f4a6c8b4943219a1e0960f5f315b4f40a12471d4f23dd61919a9f392e75",
+    "from": [
+     0.0,
+     793.248,
+     1802.419,
+     2546.777,
+     3531.617,
+     4257.264,
+     5435.161,
+     6678.729,
+     8225.555,
+     9296.492,
+     11220.213,
+     12229.855,
+     12873.287,
+     14023.272,
+     14719.148,
+     16160.219,
+     16493.147,
+     17369.707,
+     18421.395,
+     19713.271,
+     20145.261,
+     21557.436,
+     23305.068,
+     24065.097
+    ]
+   }
+  },
+  {
    "id": "ruth",
    "title": "Ruth",
    "of": 4,
