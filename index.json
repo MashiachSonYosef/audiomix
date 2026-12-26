@@ -981,6 +981,224 @@
    }
   },
   {
+   "id": "deuteronomy",
+   "title": "Deuteronomy",
+   "of": 34,
+   "chapters": [
+    {
+     "n": 1,
+     "seconds": 1665.81,
+     "reads_sha256": "ab135ad8094e05c0b53eebe31cce36abac36a14fe2803878055ba2982b93b001"
+    },
+    {
+     "n": 2,
+     "seconds": 1335.74,
+     "reads_sha256": "b6b8844b319eefcfd99fec664a45109592ae845d751840062b62be6346dbe812"
+    },
+    {
+     "n": 3,
+     "seconds": 1155.44,
+     "reads_sha256": "466bdde3e4d6a1feeee01b339e4ddce33962a79e874ba02b7347df098219b77e"
+    },
+    {
+     "n": 4,
+     "seconds": 2061.24,
+     "reads_sha256": "82ec172238005340438dd2eca358a69afd811795380315dcedb2fa282665eb9f"
+    },
+    {
+     "n": 5,
+     "seconds": 1182.85,
+     "reads_sha256": "c59229f747eab9f76515ad5402cb605bb210c7f44431a561d27a319a89c9267f"
+    },
+    {
+     "n": 6,
+     "seconds": 819.32,
+     "reads_sha256": "092a8cd33929ee7b3b1b1dab42effcd8c2b3c625ad04542e35438b1b13f41ce3"
+    },
+    {
+     "n": 7,
+     "seconds": 1069.38,
+     "reads_sha256": "1b4814483065a62d7958b02aa1d41604ff40efffdb71816ddfdc5e2ed44997d2"
+    },
+    {
+     "n": 8,
+     "seconds": 744.9,
+     "reads_sha256": "4166ae3e98b4c99dedca96b6fb4a15985a96273855736b4a26f89651cfde8778"
+    },
+    {
+     "n": 9,
+     "seconds": 1264.48,
+     "reads_sha256": "1ff45b0d581e129e3081eea6be160c42bb69b3576e42ff601f73d03210ce0e29"
+    },
+    {
+     "n": 10,
+     "seconds": 818.33,
+     "reads_sha256": "fda2f5632eb6a241a8e0327561424dbcb27c7fcc7a7d1bcb69e0bcb90bf73c7c"
+    },
+    {
+     "n": 11,
+     "seconds": 1267.91,
+     "reads_sha256": "f6026271fbb964b91d1f09196e13d71e57972cf0392c6baf67edcbe746cbc96d"
+    },
+    {
+     "n": 12,
+     "seconds": 1336.44,
+     "reads_sha256": "6300c800296510633d1356a801f03fe1c9490fa6e5d693cedcf99c2f6285dd26"
+    },
+    {
+     "n": 13,
+     "seconds": 838.68,
+     "reads_sha256": "ea4f6870bc115891a0fdd29b409d206e9818996df81052f2046ebd96f3bd9f90"
+    },
+    {
+     "n": 14,
+     "seconds": 900.16,
+     "reads_sha256": "997ff9501ff0f6da75760d06b446d4e24a3dfe41292481bd21d0b60bc3907fb3"
+    },
+    {
+     "n": 15,
+     "seconds": 899.08,
+     "reads_sha256": "7e214ab08bff41c54beb499c8d2b4b79fab6c8ed7014f5149b1cfafa8119e6a7"
+    },
+    {
+     "n": 16,
+     "seconds": 872.98,
+     "reads_sha256": "4d631c49c7f5f3f86fd95f6f0ff350e36ed9d55d45d36d8815ae8450e3daf224"
+    },
+    {
+     "n": 17,
+     "seconds": 915.13,
+     "reads_sha256": "72f76b33df696c15b54776a4514fe679e62eb576db868c7369e6a469f1fd986c"
+    },
+    {
+     "n": 18,
+     "seconds": 778.45,
+     "reads_sha256": "cceebd03cdc082c880773dd128e67b43a0d76e881d9773a35c5794badf24d84d"
+    },
+    {
+     "n": 19,
+     "seconds": 842.91,
+     "reads_sha256": "14e384596a03689c7289bb2a42b89280da29b49e84678546ee452cd07ac5ebd8"
+    },
+    {
+     "n": 20,
+     "seconds": 809.34,
+     "reads_sha256": "7542748678bdd53237376a4b918ab45aa067476052515061c2cb51d3fa688094"
+    },
+    {
+     "n": 21,
+     "seconds": 890.47,
+     "reads_sha256": "6b45975c048c5f2a100874de0a575b405d6b996aef77e3705e48b03bbcc3385f"
+    },
+    {
+     "n": 22,
+     "seconds": 1095.93,
+     "reads_sha256": "c37670a98d2d4adb57cd722e0faf5c3fabaf74c2f1d60720e70b65d0c9b7826e"
+    },
+    {
+     "n": 23,
+     "seconds": 870.67,
+     "reads_sha256": "c02c35b62d80c440639c0c00737e3bd90bbdbfc7e9195c45524a87127324944d"
+    },
+    {
+     "n": 24,
+     "seconds": 838.02,
+     "reads_sha256": "014c0aa1f019c2598a8c29b51b0a1b615ddcb973ff5d102199bc8c9f0c3da7d5"
+    },
+    {
+     "n": 25,
+     "seconds": 674.51,
+     "reads_sha256": "1612665049695184ccb7b7d5fe9e647f796aaf0cf97c592d0b6e27e706baf372"
+    },
+    {
+     "n": 26,
+     "seconds": 827.5,
+     "reads_sha256": "28e601e252c9bb0b19c47f326a1388be6a5fd08d242f1435d6e5e2ded0004f67"
+    },
+    {
+     "n": 27,
+     "seconds": 817.37,
+     "reads_sha256": "4c1ee7db4ce9cb34ef8843477f868627a657306096c5b47b30274bdcf0912636"
+    },
+    {
+     "n": 28,
+     "seconds": 2579.25,
+     "reads_sha256": "3a93caec900db947d53d17ba54ccff71f510a7de2c32c240d4afed44fe949590"
+    },
+    {
+     "n": 29,
+     "seconds": 1103.84,
+     "reads_sha256": "9c4fa38784987c33081fb301dc0a84ea108b23df6ecd07861c3b3aa39f5b8fe3"
+    },
+    {
+     "n": 30,
+     "seconds": 844.41,
+     "reads_sha256": "f06e46b06ec9a5cebba415d1a65b6a03de89d10ecc9833306752ed467b264b44"
+    },
+    {
+     "n": 31,
+     "seconds": 1358.28,
+     "reads_sha256": "f15b480f9dd4936d86e751bec49d70dabc892f226dcd5082e7136157b4a0a0f6"
+    },
+    {
+     "n": 32,
+     "seconds": 1588.38,
+     "reads_sha256": "6e76dd7830509f8bef674274c7b4b5dbab8dfc2eb966947ea69c2b7ef46600fa"
+    },
+    {
+     "n": 33,
+     "seconds": 898.99,
+     "reads_sha256": "bf3f1c93010d288b87e3d743312a74da249684b7878907ab6e296a87614a5176"
+    },
+    {
+     "n": 34,
+     "seconds": 436.75,
+     "reads_sha256": "67e8f739e2040b70382cc9fb817a1505bb436fafefae8074df03b87060b3e5a1"
+    }
+   ],
+   "whole": {
+    "seconds": 36402.933,
+    "bytes": 64272881,
+    "sha256": "e7ee239465fd078de826ac2b104183564a6b8425009f5a5d920b65d548980ff2",
+    "from": [
+     0.0,
+     1665.808,
+     3001.548,
+     4156.989,
+     6218.228,
+     7401.081,
+     8220.405,
+     9289.787,
+     10034.685,
+     11299.167,
+     12117.492,
+     13385.399,
+     14721.835,
+     15560.511,
+     16460.667,
+     17359.748,
+     18232.729,
+     19147.863,
+     19926.311,
+     20769.224,
+     21578.565,
+     22469.039,
+     23564.971,
+     24435.643,
+     25273.659,
+     25948.164,
+     26775.661,
+     27593.032,
+     30172.281,
+     31276.119,
+     32120.532,
+     33478.815,
+     35067.191,
+     35966.179
+    ]
+   }
+  },
+  {
    "id": "ruth",
    "title": "Ruth",
    "of": 4,
