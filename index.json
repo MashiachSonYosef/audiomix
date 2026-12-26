@@ -5636,6 +5636,99 @@
      8648.173
     ]
    }
+  },
+  {
+   "id": "nehemiah",
+   "title": "Nehemiah",
+   "at": "/audiohebrew/word/",
+   "of": 13,
+   "chapters": [
+    {
+     "n": 1,
+     "seconds": 520.88,
+     "reads_sha256": "eff7cd08fb79cac55f361f5bf7ed6cf87a1efa42d673fe18ec01157ada07b0f4"
+    },
+    {
+     "n": 2,
+     "seconds": 944.54,
+     "reads_sha256": "73a93091e9f42b95d3dbc786584128d49a172232be9c35a1ebab150e56b04302"
+    },
+    {
+     "n": 3,
+     "seconds": 1438.26,
+     "reads_sha256": "a33f964f39f7ad39c4429feb4cdc42e1825e7c2c4e80d748c6bd37a69b37b930"
+    },
+    {
+     "n": 4,
+     "seconds": 655.32,
+     "reads_sha256": "066c69590159fb69e820dabe78342cd99c67885ee7bc947aa5101188af4a6e3b"
+    },
+    {
+     "n": 5,
+     "seconds": 837.18,
+     "reads_sha256": "4b6dc511837cfdcae9fbdfc8f0e08ed726ea32bdff2dd6a89cf028450b1dc11d"
+    },
+    {
+     "n": 6,
+     "seconds": 786.78,
+     "reads_sha256": "6d7a2895f6a8d7b7ba65a940fec5ab9fe6dfd72da49080e9837bb385a240ca9e"
+    },
+    {
+     "n": 7,
+     "seconds": 1669.82,
+     "reads_sha256": "8737ed4264dff140806223c011fe19559131dc39996f20b1223a399d26658d0b"
+    },
+    {
+     "n": 8,
+     "seconds": 915.57,
+     "reads_sha256": "7fda8b8b2d3a7c16b75b51b99b51a63ca57f8f1d47975547e8c34dcaee7535c6"
+    },
+    {
+     "n": 9,
+     "seconds": 1710.38,
+     "reads_sha256": "8d0acd35437f66ef948e25927745c72df6d4999cab9a0fd3bb5cc79a35859414"
+    },
+    {
+     "n": 10,
+     "seconds": 907.74,
+     "reads_sha256": "f3ea07df8aa8b4463e88fd1e6b3cdff05fd7333036720ab7b4a616544703fded"
+    },
+    {
+     "n": 11,
+     "seconds": 1005.13,
+     "reads_sha256": "36655e6dfe66cc0eda268d434a3f22971c0cec90ad520a2af26c7719b284245a"
+    },
+    {
+     "n": 12,
+     "seconds": 1266.35,
+     "reads_sha256": "f3f9fa248a4d5b130e944ea9e981803a83c1247015cb54e77fa427b2b2508493"
+    },
+    {
+     "n": 13,
+     "seconds": 1232.03,
+     "reads_sha256": "b2e567327794ea8585cfdbc3c809f0b2aa2a6544fe0aa2a945504e35fc23537a"
+    }
+   ],
+   "whole": {
+    "seconds": 13889.975,
+    "bytes": 24563174,
+    "sha256": "60ab9c513bd10861bbbae10738f45999f2bfd57bf67a90872133bc9772d6ea02",
+    "from": [
+     0.0,
+     520.879,
+     1465.42,
+     2903.681,
+     3559.005,
+     4396.183,
+     5182.96,
+     6852.781,
+     7768.355,
+     9478.735,
+     10386.471,
+     11391.599,
+     12657.944
+    ]
+   }
   }
  ]
 }
