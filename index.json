@@ -5561,6 +5561,81 @@
      14992.675
     ]
    }
+  },
+  {
+   "id": "ezra",
+   "title": "Ezra",
+   "at": "/audio/word/",
+   "of": 10,
+   "chapters": [
+    {
+     "n": 1,
+     "seconds": 481.09,
+     "reads_sha256": "010033bb125c6604e307cef4c40ff07f1bbc9f2aee2c731a8bd804f92ad3c778"
+    },
+    {
+     "n": 2,
+     "seconds": 1453.77,
+     "reads_sha256": "e058816358ee4406546322fc0fac21e6f47976ed2412cc787c4305a80ef84f36"
+    },
+    {
+     "n": 3,
+     "seconds": 657.38,
+     "reads_sha256": "f5fb704720a6b88276392901d50936c15d5dc6c24537a9482f89e7eb98d71e2a"
+    },
+    {
+     "n": 4,
+     "seconds": 1055.28,
+     "reads_sha256": "99857b048975d7c5788cc9ef86ada923fe2bb0808b694727da5d2f0a420897c1"
+    },
+    {
+     "n": 5,
+     "seconds": 843.19,
+     "reads_sha256": "0f0c8b1a335b2fce4a118891cbfba3817c009029ffacc7d09232dcf7dafd17ae"
+    },
+    {
+     "n": 6,
+     "seconds": 1028.03,
+     "reads_sha256": "4e5871526823e667932c69d536ea67f74469f924c32aa71eed0db237baaf10cb"
+    },
+    {
+     "n": 7,
+     "seconds": 1124.75,
+     "reads_sha256": "9592a8d58682f6c58999178116d4629183df224534d7833f740dfe3349c4e987"
+    },
+    {
+     "n": 8,
+     "seconds": 1241.62,
+     "reads_sha256": "7ac1d2e99e00a71814420babdca2ccd03036b52378332259c916e634e5078d28"
+    },
+    {
+     "n": 9,
+     "seconds": 763.08,
+     "reads_sha256": "99106a5234340edd147cf44b05ed98a8a6133fc8f558d4be64fe64a5a9d03c68"
+    },
+    {
+     "n": 10,
+     "seconds": 1244.4,
+     "reads_sha256": "04e35d96e89a686b17c163b3463ee359711da2f4c298c48244b37d1e0a11d435"
+    }
+   ],
+   "whole": {
+    "seconds": 9892.576,
+    "bytes": 17471812,
+    "sha256": "046a4234e7725f545889f5e191eae531350e110555e153f4bc0b933478032b83",
+    "from": [
+     0.0,
+     481.087,
+     1934.852,
+     2592.229,
+     3647.507,
+     4490.692,
+     5518.719,
+     6643.473,
+     7885.092,
+     8648.173
+    ]
+   }
   }
  ]
 }
