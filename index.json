@@ -3694,6 +3694,105 @@
    }
   },
   {
+   "id": "zechariah",
+   "title": "Zechariah",
+   "at": "/audio/word/",
+   "of": 14,
+   "chapters": [
+    {
+     "n": 1,
+     "seconds": 697.53,
+     "reads_sha256": "f321feb150eb5f4e06f38ee779364ca0050ac1c6d8c6d528daab6b2214f184bd"
+    },
+    {
+     "n": 2,
+     "seconds": 549.84,
+     "reads_sha256": "19fca374dcaee8b15a65aceb78a5f9a6e232469e900741653368b7dd66825663"
+    },
+    {
+     "n": 3,
+     "seconds": 412.39,
+     "reads_sha256": "8a66ef89886f76a56c44b4a9d50573ed0ebf94bcf689464dc75f3c9e31a2145c"
+    },
+    {
+     "n": 4,
+     "seconds": 477.44,
+     "reads_sha256": "9cd3358a0493ec73ec07e692bbe6540af98be028391f9251fffdf709cc55fdcb"
+    },
+    {
+     "n": 5,
+     "seconds": 397.72,
+     "reads_sha256": "7f0b7a6de58b1152c26ee5099e6a556ec2b3404302ea62c84c6722b9e6a19c47"
+    },
+    {
+     "n": 6,
+     "seconds": 529.43,
+     "reads_sha256": "6a192ccf2c6c86d1a8340d285b828583f52c05a67d609aee2e96c91be0829bea"
+    },
+    {
+     "n": 7,
+     "seconds": 481.78,
+     "reads_sha256": "f6a03f0841608de42cbf2030d00999321cb0870d9f8da427caad51b87473f82d"
+    },
+    {
+     "n": 8,
+     "seconds": 900.19,
+     "reads_sha256": "0c33a34fbe07dca5c7dc3fb9881f5d6eec6a7ac43e534e74d84551efc8d36a9e"
+    },
+    {
+     "n": 9,
+     "seconds": 589.68,
+     "reads_sha256": "2032f77d469adad44008c66d969e3cf0a12633f404e8441b0ce046e8da5b6e06"
+    },
+    {
+     "n": 10,
+     "seconds": 435.62,
+     "reads_sha256": "96da34e6995961d51ba360f9101a6b12cc29852b2d44bdf929712ce262d3a3e4"
+    },
+    {
+     "n": 11,
+     "seconds": 632.8,
+     "reads_sha256": "f7e132796380defb7998801a0aec23847b2420aa1bf7ae3ccd2afcd3173b01d5"
+    },
+    {
+     "n": 12,
+     "seconds": 578.91,
+     "reads_sha256": "09e6cc87880e647085febca53517aaedf7515a22895d241e02063ab7fe7fc053"
+    },
+    {
+     "n": 13,
+     "seconds": 384.59,
+     "reads_sha256": "d6d92599b35dee97e60c7266f3203f6d06ebcc889798f313e0c2e4b0ef1cee19"
+    },
+    {
+     "n": 14,
+     "seconds": 926.41,
+     "reads_sha256": "e53b01261abbe2ad3502734d867c7deecd34aea07f6eef94567d8e60da762cbc"
+    }
+   ],
+   "whole": {
+    "seconds": 7994.311,
+    "bytes": 14085488,
+    "sha256": "447cbd87badb7db91089e444a7af847743e83928cdcbf76b2b079820e2d9812d",
+    "from": [
+     0.0,
+     697.527,
+     1247.363,
+     1659.757,
+     2137.197,
+     2534.913,
+     3064.341,
+     3546.117,
+     4446.308,
+     5035.984,
+     5471.603,
+     6104.404,
+     6683.316,
+     7067.904
+    ]
+   }
+  },
+  {
    "id": "lamentations",
    "title": "Lamentations",
    "of": 5,
