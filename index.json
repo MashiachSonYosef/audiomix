@@ -3601,6 +3601,99 @@
    }
   },
   {
+   "id": "habakkuk",
+   "title": "Habakkuk",
+   "at": "/audio/word/",
+   "of": 3,
+   "chapters": [
+    {
+     "n": 1,
+     "seconds": 517.86,
+     "reads_sha256": "e7cc2ee1d1669458f4920f115fbc715d2f9185fae08a4b1e4f147f7cd8b95ab2"
+    },
+    {
+     "n": 2,
+     "seconds": 679.61,
+     "reads_sha256": "79d74f7e28819c3b179b54577e46b53001c8974d69d499a05cd9d204706351a6"
+    },
+    {
+     "n": 3,
+     "seconds": 566.56,
+     "reads_sha256": "561e9e6090e69b8e3d97b09f7b227070019ce8141cb5cae04dddbebd26c68d4b"
+    }
+   ],
+   "whole": {
+    "seconds": 1764.035,
+    "bytes": 3111028,
+    "sha256": "0acbd4b54bcef6f970f9e233437ea6da9ab007e238b8e2398b94589734ba89aa",
+    "from": [
+     0.0,
+     517.863,
+     1197.471
+    ]
+   }
+  },
+  {
+   "id": "zephaniah",
+   "title": "Zephaniah",
+   "at": "/audio/word/",
+   "of": 3,
+   "chapters": [
+    {
+     "n": 1,
+     "seconds": 690.86,
+     "reads_sha256": "bd4da352a4d2cba44c68386f05204fe9bd3b48475797b34629e6c3ab171f3255"
+    },
+    {
+     "n": 2,
+     "seconds": 572.36,
+     "reads_sha256": "2d56fdf714291ddedb4354c776a4c80764d0d4cfaa353eb8322bd195bfed3d0f"
+    },
+    {
+     "n": 3,
+     "seconds": 719.33,
+     "reads_sha256": "7238b29f9a7d86fb8b102fdde49eade791caf0325c1c545340a2dd790fec6637"
+    }
+   ],
+   "whole": {
+    "seconds": 1982.551,
+    "bytes": 3500643,
+    "sha256": "fa6b574f2563fcb323e012f8b6d640312dddf856ad0d5bb8ee14a959b6f4bc7c",
+    "from": [
+     0.0,
+     690.864,
+     1263.225
+    ]
+   }
+  },
+  {
+   "id": "haggai",
+   "title": "Haggai",
+   "at": "/audio/word/",
+   "of": 2,
+   "chapters": [
+    {
+     "n": 1,
+     "seconds": 610.89,
+     "reads_sha256": "aa028dafca6d54f08f407866a9f72022f45dcf86ec0b800ad3e6e517b26b9f19"
+    },
+    {
+     "n": 2,
+     "seconds": 909.74,
+     "reads_sha256": "3d389fdfecd08b519a858f5e29ffece674b2618e767915e04c1868e57a14cc98"
+    }
+   ],
+   "whole": {
+    "seconds": 1520.627,
+    "bytes": 2671434,
+    "sha256": "26d127783b404245db4ac6eb87740dc3b61457812a9d7f0b277faf72d4c1b7ab",
+    "from": [
+     0.0,
+     610.889
+    ]
+   }
+  },
+  {
    "id": "lamentations",
    "title": "Lamentations",
    "of": 5,
