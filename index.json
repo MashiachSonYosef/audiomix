@@ -3383,6 +3383,75 @@
    }
   },
   {
+   "id": "amos",
+   "title": "Amos",
+   "at": "/audio/word/",
+   "of": 9,
+   "chapters": [
+    {
+     "n": 1,
+     "seconds": 554.78,
+     "reads_sha256": "7d9f6d0de1fd0d3d421092e155b5465ba1e441aa0cd8fae95067f92e09da7a34"
+    },
+    {
+     "n": 2,
+     "seconds": 553.38,
+     "reads_sha256": "b507ec0d9bef4df529c5e0037adb80975d3e5720cb96a7fea00a8e2439ba0ead"
+    },
+    {
+     "n": 3,
+     "seconds": 530.89,
+     "reads_sha256": "9f185ad0c69cbe1350ec9a61f9127a66116505e029ab6fe3627dc4432fdc8e79"
+    },
+    {
+     "n": 4,
+     "seconds": 558.99,
+     "reads_sha256": "6b7cc90886aa6dfe945fd32691fca025d301d905a114c55c9d16fddcf4807229"
+    },
+    {
+     "n": 5,
+     "seconds": 824.51,
+     "reads_sha256": "769c32d985757a4e6ea63af459d666773168ef7d414b1553b6c3d34406f93da8"
+    },
+    {
+     "n": 6,
+     "seconds": 470.45,
+     "reads_sha256": "9c0dc3b5671710518d57fd4ccacf86431f7a7838585c61f445301f914041f5d3"
+    },
+    {
+     "n": 7,
+     "seconds": 635.73,
+     "reads_sha256": "b5914ce62fa78d33798bca5a3c4c2f933ca60abd25b24cb77c660af2d526b42b"
+    },
+    {
+     "n": 8,
+     "seconds": 492.23,
+     "reads_sha256": "3b4a0e019ae653501bbe5e9be22055d4066342cbdc7efd79138bad3cb4c42bc1"
+    },
+    {
+     "n": 9,
+     "seconds": 636.59,
+     "reads_sha256": "cc9c44374366a4c1989dbd39c11c5c6a30a558e6c033b5d7fe5f9d2a1dd69e0d"
+    }
+   ],
+   "whole": {
+    "seconds": 5257.547,
+    "bytes": 9262027,
+    "sha256": "eaa41a4726bd09862b2abce129c81599ec806c00dafe22db967948df330e33ed",
+    "from": [
+     0.0,
+     554.777,
+     1108.161,
+     1639.056,
+     2198.044,
+     3022.555,
+     3493.003,
+     4128.732,
+     4620.961
+    ]
+   }
+  },
+  {
    "id": "obadiah",
    "title": "Obadiah",
    "at": "/audio/word/",
@@ -3439,6 +3508,95 @@
      643.341,
      937.116,
      1297.889
+    ]
+   }
+  },
+  {
+   "id": "micah",
+   "title": "Micah",
+   "at": "/audio/word/",
+   "of": 7,
+   "chapters": [
+    {
+     "n": 1,
+     "seconds": 559.47,
+     "reads_sha256": "b9e68f742887a5d6948564bee088e95d195e43e345bd10048b4e3e42e11d1b4f"
+    },
+    {
+     "n": 2,
+     "seconds": 464.89,
+     "reads_sha256": "29a9bcd9a7540c28cb6c2653b3d9e1b8ecfc9abddc2e5e650c007861c8da00d6"
+    },
+    {
+     "n": 3,
+     "seconds": 437.26,
+     "reads_sha256": "5fdb970410946bd1811ece4d85447ac17f15333061b59892c64d63552eef2609"
+    },
+    {
+     "n": 4,
+     "seconds": 582.06,
+     "reads_sha256": "284ab8140ed7333dc786f8b7cd68aa6864483cec686411b9623f7993cc432ded"
+    },
+    {
+     "n": 5,
+     "seconds": 462.26,
+     "reads_sha256": "a47b6717bd4edfda6e14f06fc9c71d09a9c7271728dd8f8deacbc56b5b6df089"
+    },
+    {
+     "n": 6,
+     "seconds": 532.09,
+     "reads_sha256": "1446817e930bfdfdfbfa3095c64732ee9d8cefc9e2313c921fafd8fbdd14506c"
+    },
+    {
+     "n": 7,
+     "seconds": 647.34,
+     "reads_sha256": "fd8b44c7ae2b55d6d1d6fcd3a617844ed47c2a3b3ec32cf3bd8baf1b735fd819"
+    }
+   ],
+   "whole": {
+    "seconds": 3685.377,
+    "bytes": 6513111,
+    "sha256": "936f956ae113ca5af3ed422a58a0d4b0603c3c0d50b200a6ba956e5b037fb56b",
+    "from": [
+     0.0,
+     559.469,
+     1024.361,
+     1461.617,
+     2043.681,
+     2505.943,
+     3038.036
+    ]
+   }
+  },
+  {
+   "id": "nahum",
+   "title": "Nahum",
+   "of": 3,
+   "chapters": [
+    {
+     "n": 1,
+     "seconds": 409.4,
+     "reads_sha256": "5a3891c602f0c7c442d8f8cb86a9ef4accd85da01ca1c559f53a8ced6d9de4ff"
+    },
+    {
+     "n": 2,
+     "seconds": 469.36,
+     "reads_sha256": "2d68ee9e56ff2af689108d6499ca8f02ef3d95bbd5199f045e5b5597dd3ca4de"
+    },
+    {
+     "n": 3,
+     "seconds": 616.1,
+     "reads_sha256": "2b0473274c930909d9567744e1944d228e842703497982058afb5b8ad66628a4"
+    }
+   ],
+   "whole": {
+    "seconds": 1494.863,
+    "bytes": 2644964,
+    "sha256": "31827f91265cb90f189c9298de18c9ec1fa46c5c0e92e00fde95f8ae04466e90",
+    "from": [
+     0.0,
+     409.403,
+     878.763
     ]
    }
   },
