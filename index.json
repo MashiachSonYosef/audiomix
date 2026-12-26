@@ -5400,6 +5400,81 @@
      7049.677
     ]
    }
+  },
+  {
+   "id": "esther",
+   "title": "Esther",
+   "at": "/audio/word/",
+   "of": 10,
+   "chapters": [
+    {
+     "n": 1,
+     "seconds": 955.4,
+     "reads_sha256": "ff28a4197a5ca9b23e3786f95fe27b8ff7d8f2c1376c4db3ec1880a79be40743"
+    },
+    {
+     "n": 2,
+     "seconds": 1112.39,
+     "reads_sha256": "9f0856259670511023650a223436728ff884bec38c4ce1f5d05dcf7d177792a6"
+    },
+    {
+     "n": 3,
+     "seconds": 774.97,
+     "reads_sha256": "c8c816a4c09d213542c6dc8531fa0a97b3e9b4c4e3704a639fa0a2e55e6fbd9c"
+    },
+    {
+     "n": 4,
+     "seconds": 718.92,
+     "reads_sha256": "362014e85f33853cc5a99974ad25adcc86ab76a6d6d3546e6f0d493c0efb196d"
+    },
+    {
+     "n": 5,
+     "seconds": 653.94,
+     "reads_sha256": "0e202e876f5508b720cf1e71fb718d7b3c8d5833a44654e13c25aec3d1eac32a"
+    },
+    {
+     "n": 6,
+     "seconds": 664.22,
+     "reads_sha256": "1167f667f1cd497c0377e2819eb43884a5c066f44a72fc758d84c9b66a71115e"
+    },
+    {
+     "n": 7,
+     "seconds": 476.44,
+     "reads_sha256": "be26c68f73251fc30439873dbc3fe6eefb85020fa7789729860a47f378bb6c6c"
+    },
+    {
+     "n": 8,
+     "seconds": 886.61,
+     "reads_sha256": "5f378e704e2966336fb211a538bf387a0eeb7b8da8d60f8061189cf4cf565142"
+    },
+    {
+     "n": 9,
+     "seconds": 1388.03,
+     "reads_sha256": "a798b585832a7a9033f32568f7e93dc50d5f296c8cd45d15d542c35c627538dc"
+    },
+    {
+     "n": 10,
+     "seconds": 125.12,
+     "reads_sha256": "3426d2ae736a814256a8d72f5652f92024dae5bfe9a5a0a77fcd375d15960ba3"
+    }
+   ],
+   "whole": {
+    "seconds": 7756.06,
+    "bytes": 13687577,
+    "sha256": "88b31172fc33675378cb775bb45112cea0575f55c75ca342156ecdccd49c59e0",
+    "from": [
+     0.0,
+     955.403,
+     2067.791,
+     2842.76,
+     3561.684,
+     4215.625,
+     4879.849,
+     5356.292,
+     6242.907,
+     7630.941
+    ]
+   }
   }
  ]
 }
