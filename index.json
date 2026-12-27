@@ -1515,8 +1515,8 @@
     },
     {
      "n": 3,
-     "seconds": 648.11,
-     "reads_sha256": "4ae474224bb62b0164d0749f9de7de5f42294995bdf3eb066cf2f2b5fed5a298"
+     "seconds": 649.01,
+     "reads_sha256": "336bce062dd592b131c80c6b37bcf2baffd36fe482f95fba72513014d7a9aa1d"
     },
     {
      "n": 4,
@@ -1525,14 +1525,14 @@
     }
    ],
    "whole": {
-    "seconds": 3283.903,
-    "bytes": 5791217,
-    "sha256": "fd71caa1edb58b39323d5650ebaacb0e0e7f6484656f7b011ea250c5539c1ac5",
+    "seconds": 3284.808,
+    "bytes": 5793280,
+    "sha256": "8d1c754426d849eadb6df8b9dc081e31c4946f865cc6238708554d53802e188b",
     "from": [
      0.0,
      835.216,
      1807.839,
-     2455.945
+     2456.851
     ]
    }
   },
